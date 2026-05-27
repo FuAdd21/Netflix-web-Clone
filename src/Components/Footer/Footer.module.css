@@ -1,0 +1,121 @@
+.footer {
+  background-color: #000;
+  color: #808080;
+  padding: 4rem 0 2rem;
+  width: 100%;
+}
+
+.container {
+  max-width: 980px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+/* ========================
+   Social Icons
+======================== */
+
+.socialIcons {
+  display: flex;
+  gap: 1.6rem;
+  margin-bottom: 2rem;
+}
+
+.socialIcons a {
+  color: #ffffff;
+  font-size: 1.5rem;
+  transition: color 0.3s ease;
+}
+
+.socialIcons a:hover {
+  color: #b3b3b3;
+}
+
+/* ========================
+   Footer Links
+======================== */
+
+.linksContainer {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+}
+
+.column {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.column li {
+  margin-bottom: 1rem;
+}
+
+.column a {
+  text-decoration: none;
+  color: #808080;
+  font-size: 0.9rem;
+  transition: color 0.3s ease;
+}
+
+.column a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ========================
+   Copyright
+======================== */
+
+.copyright {
+  margin-top: 2rem;
+  font-size: 0.85rem;
+  color: #808080;
+}
+
+/* ========================
+   Tablet
+======================== */
+
+@media (max-width: 768px) {
+  .linksContainer {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+  }
+
+  .socialIcons {
+    gap: 1.2rem;
+  }
+}
+
+/* ========================
+   Mobile
+======================== */
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 3rem 0 1.5rem;
+  }
+
+  .container {
+    padding: 0 1.5rem;
+  }
+
+  .linksContainer {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+
+  .column {
+    margin-bottom: 1rem;
+  }
+
+  .socialIcons {
+    justify-content: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .socialIcons a {
+    font-size: 1.3rem;
+  }
+}
