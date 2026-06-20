@@ -33,12 +33,12 @@ function Header() {
         <img className={styles.logo} src={logo} alt="" />
 
         <nav className={styles.nav}>
-          <Link className={styles.navLink} href="">Home</Link>
-          <Link className={styles.navLink} href="">TV Shows</Link>
-          <Link className={styles.navLink} href="">Movies</Link>
-          <Link className={styles.navLink} href="">New & Popular</Link>
-          <Link className={styles.navLink} href="">My List</Link>
-          <Link className={styles.navLink} href="">Browse by Language</Link>
+          <Link className={styles.navLink} to="/">Home</Link>
+          <Link className={styles.navLink} to="/">TV Shows</Link>
+          <Link className={styles.navLink} to="/">Movies</Link>
+          <Link className={styles.navLink} to="/">New & Popular</Link>
+          <Link className={styles.navLink} to="/">My List</Link>
+          <Link className={styles.navLink} to="/">Browse by Language</Link>
         </nav>
 
         <div className={styles.rightSection}>

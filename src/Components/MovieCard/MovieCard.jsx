@@ -4,20 +4,27 @@ import { BsPlusCircle } from "react-icons/bs";
 import { GoCheckCircleFill } from "react-icons/go";
 import { IoIosArrowDropdownCircle } from "react-icons/io";
 
+const IMAGE_BASE = "https://image.tmdb.org/t/p/w500"
+
 
 function MovieCard({ movie }) {
-  let genres = ["Adventure", "Action", "Thriller"];
+  const genres = movie?.genres || ["Adventure", "Action", "Thriller"];
+  const imagePath = movie?.backdrop_path || movie?.poster_path;
+  const posterUrl = imagePath?.startsWith?.("/")
+    ? `${IMAGE_BASE}${imagePath}`
+    : imagePath || "";
+
   return (
     <div className={styles.cardWrapper}>
       {/* poster image  */}
-      <img className={styles.poster} src={movie?.poster_path} alt="poster image" />
+      <img className={styles.poster} src={posterUrl} alt="poster image" />
 
       {/* hover card  */}
       <div className={styles.hoverCard}>
         {/* img  */}
-        <img className={styles.hoverImage} src={movie?.poster_path} alt="hoover image" />
+        <img className={styles.hoverImage} src={posterUrl} alt="hoover image" />
         {/* badge  */}
-        <div className={styles.badge}>Recently added</div>
+        <div className={styles.badge}>{movie?.badge || "Recently added"}</div>
         {/* button row */}
         <div className={styles.buttonsRow}>
           <FaCirclePlay className={styles.circleButton} color="white" size={40} />
@@ -28,9 +35,9 @@ function MovieCard({ movie }) {
 
         {/* meta data row */}
         <div className={styles.metaRow}>
-          <span className={styles.tag}>U/A 16+</span>
-          <span className={styles.tag}>Movie</span>
-          <span className={styles.tag}>HD</span>
+          <span className={styles.tag}>{movie?.matureRating || "U/A 16+"}</span>
+          <span className={styles.tag}>{movie?.category || "Movie"}</span>
+          <span className={styles.tag}>{movie?.quality || "HD"}</span>
         </div>
 
         {/* genres  */}
