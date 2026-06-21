@@ -1,4 +1,4 @@
-const API_KEY = "c42c9f50b5d91c03de243eb26d4b636e";
+const API_KEY = import.meta.env.VITE_TMDB_API_KEY
 
 const requests = {
   fetchTrending: `/trending/all/week?api_key=${API_KEY}&language=en-US`,
