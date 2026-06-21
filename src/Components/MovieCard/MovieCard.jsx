@@ -27,10 +27,10 @@ function MovieCard({ movie }) {
         <div className={styles.badge}>{movie?.badge || "Recently added"}</div>
         {/* button row */}
         <div className={styles.buttonsRow}>
-          <FaCirclePlay className={styles.circleButton} color="white" size={40} />
-          <BsPlusCircle className={styles.circleButton} color="white" size={40} />
-          <GoCheckCircleFill className={styles.circleButton} color="white" size={40} />
-          <IoIosArrowDropdownCircle  className={styles.circleButtonSmall} color="white" size={40} />
+          <FaCirclePlay className={styles.circleButton} color="white" size={25} />
+          <BsPlusCircle className={styles.circleButton} color="white" size={25} />
+          <GoCheckCircleFill className={styles.circleButton} color="white" size={25} />
+          <IoIosArrowDropdownCircle  className={styles.circleButtonSmall} color="white" size={25} />
         </div>
 
         {/* meta data row */}

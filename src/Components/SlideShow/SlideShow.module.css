@@ -1,7 +1,6 @@
 .title {
   color: white;
   margin: 0 0 14px;
-  padding-left: 28px;
   font-size: 18px;
   line-height: 1.2;
   font-weight: 800;
@@ -17,8 +16,8 @@
 
 /* Swiper container */
 .Row :global(.swiper) {
-  height: 116px;
-  padding: 0 70px; 
+  height: 100px;
+  padding: 0 30px; 
   overflow: visible;
 }
 
@@ -26,7 +25,7 @@
 .Row :global(.swiper-slide) {
   display: flex;
   align-items: flex-start;
-  height: 86px; 
+  height: 50px; 
   width: auto !important;
 }
 
@@ -40,8 +39,8 @@
   transition: opacity 0.3s ease;
   top: 50%;
   transform: translateY(-50%);
-  width: 44px;
-  height: 86px;
+  width: 17px;
+  height: 25px;
   margin-top: 0;
   background: rgba(0, 0, 0, 0.38) !important;
 }

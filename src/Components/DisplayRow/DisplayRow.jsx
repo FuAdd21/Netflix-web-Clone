@@ -62,6 +62,10 @@ function DisplayRow() {
     <SlideShow title="Netflix trending" movies={movies.trending}/>
     <SlideShow title="Popular on Netflix" movies={movies.netflixOriginals}/>
     <SlideShow title="Action" movies={movies.action}/>
+    <SlideShow title="Comedy" movies={movies.comedy}/>
+    <SlideShow title="Horror" movies={movies.horror}/>
+    <SlideShow title="Romance" movies={movies.romance}/>
+    <SlideShow title="Documentaries" movies={movies.documentaries}/>
     <SlideShow title="Top Rated" movies={movies.topRated}/>
   </div>
 )

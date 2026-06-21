@@ -15,7 +15,7 @@ function SlideShow({ title, movies }) {
         <Swiper
         modules={[Navigation]}
         navigation
-        spaceBetween={54}
+        spaceBetween={45}
         slidesPerView="auto"
         >
           {movies?.map((movie) => (

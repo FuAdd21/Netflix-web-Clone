@@ -23,12 +23,12 @@ function Banner() {
         {/* buttons */}
         <div className={styles.buttonContainer}>
           <button className={styles.button}>
-            <Play size={30} />
+            <Play size={20} />
             Play
           </button>
 
           <button className={styles.button}>
-            <Info size={30} />
+            <Info size={20} />
             My List
           </button>
         </div>
